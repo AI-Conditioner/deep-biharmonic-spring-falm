@@ -1,0 +1,4 @@
+# Modern Python >=3.10 / CUDA 12 / CPU portability track (float64 pure-JAX compatible)
+jax>=0.4.20
+optax>=0.1.7
+matplotlib>=3.8.0
