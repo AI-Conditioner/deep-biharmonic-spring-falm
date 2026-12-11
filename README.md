@@ -1,10 +1,11 @@
 # Resolving Variational Antiparallel Equilibrium and Curvature Bottlenecks in Deep Biharmonic PDEs
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.16006-b31b1b.svg)](https://arxiv.org/abs/2612.16006)
 [![Precision](https://img.shields.io/badge/precision-IEEE754%20float64-blue.svg)](#environment--reproducibility)
 [![Framework](https://img.shields.io/badge/framework-Pure%20Functional%20JAX-9cf.svg)](#codebase-structure)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-Official pure-JAX reference implementation for **"Resolving Variational Antiparallel Equilibrium and Curvature Bottlenecks in Deep Biharmonic PDEs"** (*Kunjian Wang*).
+Official pure-JAX reference implementation for **["Resolving Variational Antiparallel Equilibrium and Curvature Bottlenecks in Deep Biharmonic PDEs"](https://arxiv.org/abs/2612.16006)** (*Kunjian Wang*, arXiv:2612.16006).
 
 ---
 
@@ -128,10 +129,13 @@ If you find this codebase or analysis useful in your research, please cite:
 
 ```bibtex
 @misc{wang2026biharmonic,
-  title  = {Resolving Variational Antiparallel Equilibrium and Curvature Bottlenecks in Deep Biharmonic PDEs},
-  author = {Wang, Kunjian},
-  year   = {2026},
-  note   = {Preprint / Software: \url{https://github.com/AI-Conditioner/deep-biharmonic-spring-falm}}
+  title         = {Resolving Variational Antiparallel Equilibrium and Curvature Bottlenecks in Deep Biharmonic PDEs},
+  author        = {Wang, Kunjian},
+  year          = {2026},
+  eprint        = {2612.16006},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2612.16006}
 }
 ```
 
